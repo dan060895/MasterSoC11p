@@ -241,10 +241,10 @@ module core_msc_11p (
 	wire         irq_mapper_receiver2_irq;                                    // timer_0:irq -> irq_mapper:receiver2_irq
 	wire         irq_mapper_receiver3_irq;                                    // int_IPs:irq -> irq_mapper:receiver3_irq
 	wire  [31:0] nios2_gen2_0_irq_irq;                                        // irq_mapper:sender_irq -> nios2_gen2_0:irq
-	wire         rst_controller_reset_out_reset;                              // rst_controller:reset_out -> [aip_uP_0:resetn, gpio_in32:reset_n, gpio_out32:reset_n, irq_mapper:reset, mm_interconnect_0:nios2_gen2_0_reset_reset_bridge_in_reset_reset, nios2_gen2_0:reset_n, onchip_memory2_0:reset, rst_translator:in_reset, slave_0:resetn, slave_10:resetn, slave_1:resetn, slave_2:resetn, slave_3:resetn, slave_4:resetn, slave_5:resetn, slave_6:resetn, slave_7:resetn, slave_8:resetn, slave_9:resetn, start_uP:reset_n]
+	wire         rst_controller_reset_out_reset;                              // rst_controller:reset_out -> [aip_uP_0:resetn, gpio_in32:reset_n, gpio_out32:reset_n, irq_mapper:reset, mm_interconnect_0:nios2_gen2_0_reset_reset_bridge_in_reset_reset, nios2_gen2_0:reset_n, onchip_memory2_0:reset, rst_translator:in_reset, slave_0:resetn, slave_10:resetn, slave_1:resetn, slave_2:resetn, slave_3:resetn, slave_4:resetn, slave_5:resetn, slave_6:resetn, slave_7:resetn, slave_9:resetn, start_uP:reset_n]
 	wire         rst_controller_reset_out_reset_req;                          // rst_controller:reset_req -> [nios2_gen2_0:reset_req, rst_translator:reset_req_in]
 	wire         nios2_gen2_0_debug_reset_request_reset;                      // nios2_gen2_0:debug_reset_request -> rst_controller:reset_in1
-	wire         rst_controller_001_reset_out_reset;                          // rst_controller_001:reset_out -> [int_IPs:reset_n, jtag_uart_0:rst_n, mm_interconnect_0:jtag_uart_0_reset_reset_bridge_in_reset_reset, timer_0:reset_n]
+	wire         rst_controller_001_reset_out_reset;                          // rst_controller_001:reset_out -> [int_IPs:reset_n, jtag_uart_0:rst_n, mm_interconnect_0:jtag_uart_0_reset_reset_bridge_in_reset_reset, slave_8:resetn, timer_0:reset_n]
 
 	avalon_aip_avalon_interface aip_up_0 (
 		.address              (mm_interconnect_0_aip_up_0_avalon_slave_0_address),    //        avalon_slave_0.address
@@ -530,7 +530,7 @@ module core_msc_11p (
 		.writedata            (mm_interconnect_0_slave_8_avalon_slave_0_writedata),  //                      .writedata
 		.read                 (mm_interconnect_0_slave_8_avalon_slave_0_read),       //                      .read
 		.readdata             (mm_interconnect_0_slave_8_avalon_slave_0_readdata),   //                      .readdata
-		.resetn               (~rst_controller_reset_out_reset),                     //                 reset.reset_n
+		.resetn               (~rst_controller_001_reset_out_reset),                 //                 reset.reset_n
 		.clk                  (clk_clk),                                             //                   clk.clk
 		.i_aip_dataOut_export (port_s8_aip_dataout),                                 // external_connection_1.aip_dataout
 		.i_aip_int_export     (port_s8_aip_int),                                     //                      .aip_int

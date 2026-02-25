@@ -2148,41 +2148,41 @@ module core_msc_11p_mm_interconnect_0 (
 		.AV_SETUP_WAIT_CYCLES           (0),
 		.AV_DATA_HOLD_CYCLES            (0)
 	) slave_8_avalon_slave_0_translator (
-		.clk                    (clk_0_clk_clk),                                  //                      clk.clk
-		.reset                  (nios2_gen2_0_reset_reset_bridge_in_reset_reset), //                    reset.reset
-		.uav_address            (slave_8_avalon_slave_0_agent_m0_address),        // avalon_universal_slave_0.address
-		.uav_burstcount         (slave_8_avalon_slave_0_agent_m0_burstcount),     //                         .burstcount
-		.uav_read               (slave_8_avalon_slave_0_agent_m0_read),           //                         .read
-		.uav_write              (slave_8_avalon_slave_0_agent_m0_write),          //                         .write
-		.uav_waitrequest        (slave_8_avalon_slave_0_agent_m0_waitrequest),    //                         .waitrequest
-		.uav_readdatavalid      (slave_8_avalon_slave_0_agent_m0_readdatavalid),  //                         .readdatavalid
-		.uav_byteenable         (slave_8_avalon_slave_0_agent_m0_byteenable),     //                         .byteenable
-		.uav_readdata           (slave_8_avalon_slave_0_agent_m0_readdata),       //                         .readdata
-		.uav_writedata          (slave_8_avalon_slave_0_agent_m0_writedata),      //                         .writedata
-		.uav_lock               (slave_8_avalon_slave_0_agent_m0_lock),           //                         .lock
-		.uav_debugaccess        (slave_8_avalon_slave_0_agent_m0_debugaccess),    //                         .debugaccess
-		.av_address             (slave_8_avalon_slave_0_address),                 //      avalon_anti_slave_0.address
-		.av_write               (slave_8_avalon_slave_0_write),                   //                         .write
-		.av_read                (slave_8_avalon_slave_0_read),                    //                         .read
-		.av_readdata            (slave_8_avalon_slave_0_readdata),                //                         .readdata
-		.av_writedata           (slave_8_avalon_slave_0_writedata),               //                         .writedata
-		.av_chipselect          (slave_8_avalon_slave_0_chipselect),              //                         .chipselect
-		.av_begintransfer       (),                                               //              (terminated)
-		.av_beginbursttransfer  (),                                               //              (terminated)
-		.av_burstcount          (),                                               //              (terminated)
-		.av_byteenable          (),                                               //              (terminated)
-		.av_readdatavalid       (1'b0),                                           //              (terminated)
-		.av_waitrequest         (1'b0),                                           //              (terminated)
-		.av_writebyteenable     (),                                               //              (terminated)
-		.av_lock                (),                                               //              (terminated)
-		.av_clken               (),                                               //              (terminated)
-		.uav_clken              (1'b0),                                           //              (terminated)
-		.av_debugaccess         (),                                               //              (terminated)
-		.av_outputenable        (),                                               //              (terminated)
-		.uav_response           (),                                               //              (terminated)
-		.av_response            (2'b00),                                          //              (terminated)
-		.uav_writeresponsevalid (),                                               //              (terminated)
-		.av_writeresponsevalid  (1'b0)                                            //              (terminated)
+		.clk                    (clk_0_clk_clk),                                 //                      clk.clk
+		.reset                  (jtag_uart_0_reset_reset_bridge_in_reset_reset), //                    reset.reset
+		.uav_address            (slave_8_avalon_slave_0_agent_m0_address),       // avalon_universal_slave_0.address
+		.uav_burstcount         (slave_8_avalon_slave_0_agent_m0_burstcount),    //                         .burstcount
+		.uav_read               (slave_8_avalon_slave_0_agent_m0_read),          //                         .read
+		.uav_write              (slave_8_avalon_slave_0_agent_m0_write),         //                         .write
+		.uav_waitrequest        (slave_8_avalon_slave_0_agent_m0_waitrequest),   //                         .waitrequest
+		.uav_readdatavalid      (slave_8_avalon_slave_0_agent_m0_readdatavalid), //                         .readdatavalid
+		.uav_byteenable         (slave_8_avalon_slave_0_agent_m0_byteenable),    //                         .byteenable
+		.uav_readdata           (slave_8_avalon_slave_0_agent_m0_readdata),      //                         .readdata
+		.uav_writedata          (slave_8_avalon_slave_0_agent_m0_writedata),     //                         .writedata
+		.uav_lock               (slave_8_avalon_slave_0_agent_m0_lock),          //                         .lock
+		.uav_debugaccess        (slave_8_avalon_slave_0_agent_m0_debugaccess),   //                         .debugaccess
+		.av_address             (slave_8_avalon_slave_0_address),                //      avalon_anti_slave_0.address
+		.av_write               (slave_8_avalon_slave_0_write),                  //                         .write
+		.av_read                (slave_8_avalon_slave_0_read),                   //                         .read
+		.av_readdata            (slave_8_avalon_slave_0_readdata),               //                         .readdata
+		.av_writedata           (slave_8_avalon_slave_0_writedata),              //                         .writedata
+		.av_chipselect          (slave_8_avalon_slave_0_chipselect),             //                         .chipselect
+		.av_begintransfer       (),                                              //              (terminated)
+		.av_beginbursttransfer  (),                                              //              (terminated)
+		.av_burstcount          (),                                              //              (terminated)
+		.av_byteenable          (),                                              //              (terminated)
+		.av_readdatavalid       (1'b0),                                          //              (terminated)
+		.av_waitrequest         (1'b0),                                          //              (terminated)
+		.av_writebyteenable     (),                                              //              (terminated)
+		.av_lock                (),                                              //              (terminated)
+		.av_clken               (),                                              //              (terminated)
+		.uav_clken              (1'b0),                                          //              (terminated)
+		.av_debugaccess         (),                                              //              (terminated)
+		.av_outputenable        (),                                              //              (terminated)
+		.uav_response           (),                                              //              (terminated)
+		.av_response            (2'b00),                                         //              (terminated)
+		.uav_writeresponsevalid (),                                              //              (terminated)
+		.av_writeresponsevalid  (1'b0)                                           //              (terminated)
 	);
 
 	altera_merlin_slave_translator #(
@@ -4213,7 +4213,7 @@ module core_msc_11p_mm_interconnect_0 (
 		.ECC_ENABLE                (0)
 	) slave_8_avalon_slave_0_agent (
 		.clk                     (clk_0_clk_clk),                                           //             clk.clk
-		.reset                   (nios2_gen2_0_reset_reset_bridge_in_reset_reset),          //       clk_reset.reset
+		.reset                   (jtag_uart_0_reset_reset_bridge_in_reset_reset),           //       clk_reset.reset
 		.m0_address              (slave_8_avalon_slave_0_agent_m0_address),                 //              m0.address
 		.m0_burstcount           (slave_8_avalon_slave_0_agent_m0_burstcount),              //                .burstcount
 		.m0_byteenable           (slave_8_avalon_slave_0_agent_m0_byteenable),              //                .byteenable
@@ -4272,7 +4272,7 @@ module core_msc_11p_mm_interconnect_0 (
 		.USE_ALMOST_EMPTY_IF (0)
 	) slave_8_avalon_slave_0_agent_rsp_fifo (
 		.clk               (clk_0_clk_clk),                                           //       clk.clk
-		.reset             (nios2_gen2_0_reset_reset_bridge_in_reset_reset),          // clk_reset.reset
+		.reset             (jtag_uart_0_reset_reset_bridge_in_reset_reset),           // clk_reset.reset
 		.in_data           (slave_8_avalon_slave_0_agent_rf_source_data),             //        in.data
 		.in_valid          (slave_8_avalon_slave_0_agent_rf_source_valid),            //          .valid
 		.in_ready          (slave_8_avalon_slave_0_agent_rf_source_ready),            //          .ready
@@ -5616,19 +5616,19 @@ module core_msc_11p_mm_interconnect_0 (
 	);
 
 	core_msc_11p_mm_interconnect_0_router_002 router_012 (
-		.sink_ready         (slave_8_avalon_slave_0_agent_rp_ready),          //      sink.ready
-		.sink_valid         (slave_8_avalon_slave_0_agent_rp_valid),          //          .valid
-		.sink_data          (slave_8_avalon_slave_0_agent_rp_data),           //          .data
-		.sink_startofpacket (slave_8_avalon_slave_0_agent_rp_startofpacket),  //          .startofpacket
-		.sink_endofpacket   (slave_8_avalon_slave_0_agent_rp_endofpacket),    //          .endofpacket
-		.clk                (clk_0_clk_clk),                                  //       clk.clk
-		.reset              (nios2_gen2_0_reset_reset_bridge_in_reset_reset), // clk_reset.reset
-		.src_ready          (router_012_src_ready),                           //       src.ready
-		.src_valid          (router_012_src_valid),                           //          .valid
-		.src_data           (router_012_src_data),                            //          .data
-		.src_channel        (router_012_src_channel),                         //          .channel
-		.src_startofpacket  (router_012_src_startofpacket),                   //          .startofpacket
-		.src_endofpacket    (router_012_src_endofpacket)                      //          .endofpacket
+		.sink_ready         (slave_8_avalon_slave_0_agent_rp_ready),         //      sink.ready
+		.sink_valid         (slave_8_avalon_slave_0_agent_rp_valid),         //          .valid
+		.sink_data          (slave_8_avalon_slave_0_agent_rp_data),          //          .data
+		.sink_startofpacket (slave_8_avalon_slave_0_agent_rp_startofpacket), //          .startofpacket
+		.sink_endofpacket   (slave_8_avalon_slave_0_agent_rp_endofpacket),   //          .endofpacket
+		.clk                (clk_0_clk_clk),                                 //       clk.clk
+		.reset              (jtag_uart_0_reset_reset_bridge_in_reset_reset), // clk_reset.reset
+		.src_ready          (router_012_src_ready),                          //       src.ready
+		.src_valid          (router_012_src_valid),                          //          .valid
+		.src_data           (router_012_src_data),                           //          .data
+		.src_channel        (router_012_src_channel),                        //          .channel
+		.src_startofpacket  (router_012_src_startofpacket),                  //          .startofpacket
+		.src_endofpacket    (router_012_src_endofpacket)                     //          .endofpacket
 	);
 
 	core_msc_11p_mm_interconnect_0_router_002 router_013 (
@@ -6100,20 +6100,20 @@ module core_msc_11p_mm_interconnect_0 (
 	);
 
 	core_msc_11p_mm_interconnect_0_cmd_mux cmd_mux_010 (
-		.clk                 (clk_0_clk_clk),                                  //       clk.clk
-		.reset               (nios2_gen2_0_reset_reset_bridge_in_reset_reset), // clk_reset.reset
-		.src_ready           (cmd_mux_010_src_ready),                          //       src.ready
-		.src_valid           (cmd_mux_010_src_valid),                          //          .valid
-		.src_data            (cmd_mux_010_src_data),                           //          .data
-		.src_channel         (cmd_mux_010_src_channel),                        //          .channel
-		.src_startofpacket   (cmd_mux_010_src_startofpacket),                  //          .startofpacket
-		.src_endofpacket     (cmd_mux_010_src_endofpacket),                    //          .endofpacket
-		.sink0_ready         (cmd_demux_src10_ready),                          //     sink0.ready
-		.sink0_valid         (cmd_demux_src10_valid),                          //          .valid
-		.sink0_channel       (cmd_demux_src10_channel),                        //          .channel
-		.sink0_data          (cmd_demux_src10_data),                           //          .data
-		.sink0_startofpacket (cmd_demux_src10_startofpacket),                  //          .startofpacket
-		.sink0_endofpacket   (cmd_demux_src10_endofpacket)                     //          .endofpacket
+		.clk                 (clk_0_clk_clk),                                 //       clk.clk
+		.reset               (jtag_uart_0_reset_reset_bridge_in_reset_reset), // clk_reset.reset
+		.src_ready           (cmd_mux_010_src_ready),                         //       src.ready
+		.src_valid           (cmd_mux_010_src_valid),                         //          .valid
+		.src_data            (cmd_mux_010_src_data),                          //          .data
+		.src_channel         (cmd_mux_010_src_channel),                       //          .channel
+		.src_startofpacket   (cmd_mux_010_src_startofpacket),                 //          .startofpacket
+		.src_endofpacket     (cmd_mux_010_src_endofpacket),                   //          .endofpacket
+		.sink0_ready         (cmd_demux_src10_ready),                         //     sink0.ready
+		.sink0_valid         (cmd_demux_src10_valid),                         //          .valid
+		.sink0_channel       (cmd_demux_src10_channel),                       //          .channel
+		.sink0_data          (cmd_demux_src10_data),                          //          .data
+		.sink0_startofpacket (cmd_demux_src10_startofpacket),                 //          .startofpacket
+		.sink0_endofpacket   (cmd_demux_src10_endofpacket)                    //          .endofpacket
 	);
 
 	core_msc_11p_mm_interconnect_0_cmd_mux cmd_mux_011 (
@@ -6452,20 +6452,20 @@ module core_msc_11p_mm_interconnect_0 (
 	);
 
 	core_msc_11p_mm_interconnect_0_rsp_demux rsp_demux_010 (
-		.clk                (clk_0_clk_clk),                                  //       clk.clk
-		.reset              (nios2_gen2_0_reset_reset_bridge_in_reset_reset), // clk_reset.reset
-		.sink_ready         (router_012_src_ready),                           //      sink.ready
-		.sink_channel       (router_012_src_channel),                         //          .channel
-		.sink_data          (router_012_src_data),                            //          .data
-		.sink_startofpacket (router_012_src_startofpacket),                   //          .startofpacket
-		.sink_endofpacket   (router_012_src_endofpacket),                     //          .endofpacket
-		.sink_valid         (router_012_src_valid),                           //          .valid
-		.src0_ready         (rsp_demux_010_src0_ready),                       //      src0.ready
-		.src0_valid         (rsp_demux_010_src0_valid),                       //          .valid
-		.src0_data          (rsp_demux_010_src0_data),                        //          .data
-		.src0_channel       (rsp_demux_010_src0_channel),                     //          .channel
-		.src0_startofpacket (rsp_demux_010_src0_startofpacket),               //          .startofpacket
-		.src0_endofpacket   (rsp_demux_010_src0_endofpacket)                  //          .endofpacket
+		.clk                (clk_0_clk_clk),                                 //       clk.clk
+		.reset              (jtag_uart_0_reset_reset_bridge_in_reset_reset), // clk_reset.reset
+		.sink_ready         (router_012_src_ready),                          //      sink.ready
+		.sink_channel       (router_012_src_channel),                        //          .channel
+		.sink_data          (router_012_src_data),                           //          .data
+		.sink_startofpacket (router_012_src_startofpacket),                  //          .startofpacket
+		.sink_endofpacket   (router_012_src_endofpacket),                    //          .endofpacket
+		.sink_valid         (router_012_src_valid),                          //          .valid
+		.src0_ready         (rsp_demux_010_src0_ready),                      //      src0.ready
+		.src0_valid         (rsp_demux_010_src0_valid),                      //          .valid
+		.src0_data          (rsp_demux_010_src0_data),                       //          .data
+		.src0_channel       (rsp_demux_010_src0_channel),                    //          .channel
+		.src0_startofpacket (rsp_demux_010_src0_startofpacket),              //          .startofpacket
+		.src0_endofpacket   (rsp_demux_010_src0_endofpacket)                 //          .endofpacket
 	);
 
 	core_msc_11p_mm_interconnect_0_rsp_demux rsp_demux_011 (
@@ -7096,7 +7096,7 @@ module core_msc_11p_mm_interconnect_0 (
 		.outReadyLatency (0)
 	) avalon_st_adapter_010 (
 		.in_clk_0_clk   (clk_0_clk_clk),                                     // in_clk_0.clk
-		.in_rst_0_reset (nios2_gen2_0_reset_reset_bridge_in_reset_reset),    // in_rst_0.reset
+		.in_rst_0_reset (jtag_uart_0_reset_reset_bridge_in_reset_reset),     // in_rst_0.reset
 		.in_0_data      (slave_8_avalon_slave_0_agent_rdata_fifo_src_data),  //     in_0.data
 		.in_0_valid     (slave_8_avalon_slave_0_agent_rdata_fifo_src_valid), //         .valid
 		.in_0_ready     (slave_8_avalon_slave_0_agent_rdata_fifo_src_ready), //         .ready
